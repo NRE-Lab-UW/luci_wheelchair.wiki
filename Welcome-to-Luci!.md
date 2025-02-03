@@ -8,7 +8,7 @@ Check out the [startup page]() to get setup for development!
 
 The offical LUCI Training docs can be found here: [LUCI Training PDF](https://github.com/user-attachments/files/18644834/LUCI.Sandbox.SDK.-.Training.Docs.2.pdf)
 
-*Additional Links*
+**Additional Links**
 - [LUCI Website](https://luci.com)
 - [LUCI Github Repo](https://github.com/lucimobility/luci-ros2-sdk?tab=readme-ov-file)
 - [LUCI Documentation](https://lucimobility.github.io/luci-sdk-docs/)
